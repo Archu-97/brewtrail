@@ -32,6 +32,8 @@ p { color: var(--muted); }
 .narrow ul { padding-left: 20px; color: var(--muted); }
 form label { display: block; font-weight: 600; margin-top: 14px; }
 input, select, textarea { width: 100%; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 11px 14px; margin-top: 6px; }
+.checkbox { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
+.checkbox input { width: auto; margin: 4px 0 0; flex: none; accent-color: var(--accent); }
 .link { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; margin-left: 16px; text-decoration: underline; }
 #message { margin-top: 14px; min-height: 1.6em; }
 footer { border-top: 1px solid var(--border); padding: 28px 0; margin-top: 56px; color: var(--muted); text-align: center; }
